@@ -1,0 +1,198 @@
+{
+  "appName": "Tap Məni",
+  "common": {
+    "back": "Geri",
+    "save": "Yadda saxla",
+    "saving": "Saxlanılır...",
+    "cancel": "Ləğv et",
+    "delete": "Sil",
+    "edit": "Redaktə et",
+    "close": "Bağla",
+    "open": "Yenidən aç",
+    "loading": "Yüklənir...",
+    "networkError": "İnternet bağlantısını yoxlayın",
+    "rateLimitError": "Bir az sonra yenidən cəhd edin"
+  },
+  "home": {
+    "titleFirst": "İtdi?",
+    "titleSecond": "Tap Məni!",
+    "subtitle": "Ağıllı QR etiketlərlə ev heyvanlarınız, açarlarınız və çantalarınız tez və təhlükəsiz geri qayıtsın.",
+    "start": "Başla",
+    "stepsTitle": "Necə işləyir?",
+    "steps": [
+      {
+        "title": "Etiketi yapışdırın",
+        "description": "Əşyanızı əlavə edin, QR kodu PNG kimi yükləyin, çap edib yapışdırın."
+      },
+      {
+        "title": "Tapan oxudur",
+        "description": "Tapan şəxs telefon kamerası ilə kodu oxudur. Tətbiq yükləməyə ehtiyac yoxdur."
+      },
+      {
+        "title": "Sizə xəbər gəlir",
+        "description": "Məkan paylaşımı və gizli çat vasitəsilə əşyanızı tez geri alın."
+      }
+    ],
+    "faqTitle": "Tez-tez verilən suallar",
+    "faqs": [
+      {
+        "q": "Xidmət pulludur?",
+        "a": "Xeyr, pulsuzdur."
+      },
+      {
+        "q": "Tapan tətbiq yükləməlidir?",
+        "a": "Xeyr, telefon kamerası kifayətdir."
+      },
+      {
+        "q": "Nömrəm görünəcək?",
+        "a": "Yalnız siz icazə versəniz."
+      },
+      {
+        "q": "Bu GPS izləyicisidir?",
+        "a": "Xeyr. Məkan yalnız tapan paylaşanda gəlir."
+      },
+      {
+        "q": "Etiket zədələnsə?",
+        "a": "Paneldən QR-ı yenidən yükləyib çap edin."
+      }
+    ],
+    "contactTitle": "Əlaqə",
+    "contactDesc": "Sualınız və ya təklifiniz varsa, bizə yazın.",
+    "contactButton": "Bizə yazın",
+    "privacyLink": "Məxfilik qaydaları"
+  },
+  "login": {
+    "title": "Daxil olun",
+    "subtitle": "Əşyalarınızı və QR etiketlərinizi idarə etmək üçün Google hesabınızla daxil olun.",
+    "googleButton": "Google ilə davam et",
+    "privacyNote": "Daxil olmaqla Məxfilik qaydalarını qəbul etmiş olursunuz."
+  },
+  "welcome": {
+    "title": "Xoş gəlmisiniz!",
+    "subtitle": "Başlamaq üçün ekranda görünəcək adınızı daxil edin.",
+    "nameLabel": "Adınız",
+    "namePlaceholder": "Məsələn: Aysel",
+    "nameHint": "Bu ad tapan şəxsə çatda göstərilir",
+    "consent": "16 yaşım tamam olub və məxfilik qaydaları ilə razıyam",
+    "submit": "Davam et",
+    "consentError": "Davam etmək üçün razılıq qutusunu işarələyin"
+  },
+  "dashboard": {
+    "greeting": "Salam",
+    "countText": "Qeydiyyatda olan əşya sayı:",
+    "addButton": "Əşya əlavə et",
+    "limitReached": "Maksimum 10 əşya əlavə edə bilərsiniz",
+    "emptyTitle": "Hələ əşyanız yoxdur",
+    "emptySubtitle": "İlk əşyanızı əlavə edib QR etiket yaradın.",
+    "scans": "skan",
+    "disabled": "Söndürülüb",
+    "lostActive": "İtirilib aktiv",
+    "active": "Aktiv",
+    "newMessages": "yeni",
+    "navItems": "Əşyalarım",
+    "navAdd": "Əlavə et",
+    "navAccount": "Hesab"
+  },
+  "itemTypes": {
+    "pet": "Ev heyvanı",
+    "key": "Açar",
+    "bag": "Çanta",
+    "wallet": "Pul qabı",
+    "electronics": "Telefon və ya qulaqlıq",
+    "documents": "Sənəd qovluğu"
+  },
+  "itemForm": {
+    "newTitle": "Yeni əşya",
+    "editTitle": "Əşyanı redaktə et",
+    "chooseType": "Növünü seçin",
+    "nameLabel": "Ad",
+    "namePlaceholder": "Məsələn: Toplan",
+    "noteLabel": "Qeyd (istəyə bağlı)",
+    "notePlaceholder": "Tapan şəxsin bilməli olduğu vacib məlumatlar...",
+    "photoLabel": "Şəkil (istəyə bağlı)",
+    "photoHint": "JPG, PNG və ya WebP, maksimum 5 MB",
+    "photoUpload": "Şəkil yüklə",
+    "photoRemove": "Şəkli sil",
+    "phoneLabel": "Əlaqə nömrəsi",
+    "phonePlaceholder": "+994501234567",
+    "phoneWarning": "QR-ı oxudan hər kəs nömrənizi görə bilər",
+    "phoneInvalid": "Nömrəni +994XXXXXXXXX formatında yazın",
+    "allowCall": "Zəng etməyə icazə ver",
+    "allowWhatsapp": "WhatsApp ilə əlaqəyə icazə ver",
+    "petSection": "Heyvan məlumatları",
+    "breed": "Cins",
+    "color": "Rəng",
+    "age": "Yaş",
+    "agePlaceholder": "Məsələn: 3 yaş",
+    "temperament": "Xarakter qeydi"
+  },
+  "itemDetail": {
+    "qrHeader": "Tap Məni",
+    "qrFooter": "Tapmısınız? Oxudun",
+    "downloadPng": "PNG yüklə",
+    "regenerateQr": "Yeni QR yarat",
+    "regenerateConfirm": "Köhnə çap olunmuş etiket işləməyəcək. Davam etmək istəyirsiniz?",
+    "activeToggle": "QR etiket aktivdir",
+    "activeHint": "Söndürsəniz tapan səhifəsi açılmaz",
+    "lostToggle": "İtirilib rejimi",
+    "lostHint": "Tapan ekranında təcili xəbərdarlıq göstərir",
+    "lostDate": "İtirildiyi tarix",
+    "lostMessage": "Xüsusi mesaj (maks. 300)",
+    "rewardNote": "Mükafat qeydi (maks. 100)",
+    "saveLost": "İtirilib məlumatını saxla",
+    "chatsTitle": "Yazışmalar",
+    "noChats": "Hələ mesaj yoxdur",
+    "deleteConfirm": "Bu əşyanı və bütün yazışmalarını silmək istədiyinizə əminsiniz?",
+    "previewFinder": "Tapan səhifəsinə bax"
+  },
+  "finder": {
+    "inactive": "Bu etiket aktiv deyil",
+    "inactiveDesc": "Etiket sahibi tərəfindən söndürülüb və ya mövcud deyil.",
+    "lostBanner": "Bu əşya itirilib!",
+    "rewardPrefix": "Mükafat:",
+    "contactTitle": "Sahibinə xəbər verin",
+    "quickMessages": [
+      "Salam, əşyanız məndədir.",
+      "Onu harada təhvil verə bilərəm?",
+      "Onu təhlükəsiz yerə qoymuşam."
+    ],
+    "nameLabel": "Adınız (istəyə bağlı)",
+    "namePlaceholder": "Məsələn: Kamran",
+    "messageLabel": "Mesajınız",
+    "messagePlaceholder": "Harada tapdığınızı və ya vəziyyətini yazın...",
+    "emptyMessage": "Mesaj yazın",
+    "shareLocation": "Məkanımı paylaş",
+    "locationAdded": "Məkan əlavə edildi",
+    "locationError": "Məkan alınmadı. Mesajı onsuz da göndərə bilərsiniz",
+    "privacyNotice": "Mesajınız və məkanınız sahib silənə qədər saxlanılır",
+    "send": "Sahibinə göndər",
+    "call": "Zəng et",
+    "whatsapp": "WhatsApp",
+    "returnToChat": "Çata qayıt"
+  },
+  "chat": {
+    "notFound": "Bu yazışma mövcud deyil",
+    "saveLinkNote": "Cavabı görmək üçün bu keçidi saxlayın",
+    "copyLink": "Keçidi kopyala",
+    "linkCopied": "Keçid kopyalandı",
+    "closedBanner": "Bu yazışma bağlanıb",
+    "placeholder": "Mesaj yazın...",
+    "send": "Göndər",
+    "locationShared": "Məkan paylaşılıb",
+    "closeChat": "Çatı bağla",
+    "reopenChat": "Çatı yenidən aç",
+    "deleteChat": "Çatı sil",
+    "deleteChatConfirm": "Bu yazışmanı birdəfəlik silmək istəyirsiniz?"
+  },
+  "account": {
+    "title": "Hesab",
+    "nameLabel": "Görünən ad",
+    "saveName": "Adı yadda saxla",
+    "saved": "Yadda saxlanıldı",
+    "themeLabel": "Görünüş",
+    "themeSystem": "Sistem",
+    "themeLight": "Açıq",
+    "themeDark": "Qaranlıq",
+    "logout": "Çıxış et"
+  }
+}
